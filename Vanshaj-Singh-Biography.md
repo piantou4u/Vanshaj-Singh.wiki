@@ -1,5 +1,6 @@
-Vanshaj Singh is an Indian YouTuber, digital creator, and social media personality best known for his entertaining gaming, lifestyle, and pop culture content. Born on July 29, 2003, in Dehradun, India, he has built a loyal online audience through his engaging videos, relatable personality, and creative storytelling.
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/86c9e265-ea6c-4b49-8059-c470f3bfc950" />
+
+Vanshaj Singh is an Indian YouTuber, digital creator, and social media personality best known for his entertaining gaming, lifestyle, and pop culture content. Born on July 29, 2003, in Dehradun, India, he has built a loyal online audience through his engaging videos, relatable personality, and creative storytelling.
 
 Vanshaj launched his YouTube journey in July 2015 and steadily grew his channel by sharing gaming videos, lifestyle vlogs, and trending internet content. His channel, Vanshaj Bro, has attracted more than 480,000 subscribers, with many of his videos earning hundreds of thousands of views. Among his most popular uploads is a video explaining how to get free McDonald's in Mumbai, which gained significant attention from viewers.
 
